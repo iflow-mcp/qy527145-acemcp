@@ -1,5 +1,5 @@
 [project]
-name = "acemcp"
+name = "iflow-mcp_qy527145-acemcp"
 version = "0.2.2"
 description = "MCP server for codebase indexing and semantic search with multi-encoding support and .gitignore integration"
 readme = "README.md"
